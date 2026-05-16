@@ -1,6 +1,6 @@
 import subprocess, json, os
 
-path = print("Enter file path. ").strip()
+path = input("Enter file path. ").strip()
 
 if not os.path.isdir(path):
    print("INVALID PATH ")
