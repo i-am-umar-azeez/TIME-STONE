@@ -1,6 +1,10 @@
 import subprocess, json, os
 
-path = r"C:\Users\umair\Downloads\drive-download-20260502T090912Z-3-001"
+path = print("Enter file path. ").strip()
+
+if not os.path.isdir(path):
+   print("INVALID PATH ")
+   exit()
 
 files = os.listdir(path)
 
